@@ -1278,8 +1278,11 @@ footer .fine {
   .hero {
     padding-top: 104px;
   }
+  /* "Claude/ChatGPT" cannot wrap and is about 8.9em wide with the bubble's
+     padding, so the size is capped at what fits the column (screen minus
+     the 20px side padding, or 5vw each side once that is larger). */
   .hero h1 {
-    font-size: clamp(34px, 10.4vw, 54px);
+    font-size: clamp(30px, min(10vw, calc((100vw - 40px) / 9)), 54px);
   }
   .bubble {
     max-width: 9.6em;
